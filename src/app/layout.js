@@ -1,0 +1,58 @@
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { AuthProvider } from "@/context/AuthContext";
+import { Toaster } from "react-hot-toast";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+export const metadata = {
+  title: "VNCredit - Trustworthy Insights",
+  description: "Vietnam's leading credit reporting and business information provider.",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="min-h-screen flex flex-col bg-white text-gray-900 antialiased font-sans">
+        <AuthProvider>
+          <Toaster
+            position="top-right"
+            toastOptions={{
+              duration: 3500,
+              style: {
+                background: '#1e293b',
+                color: '#f1f5f9',
+                borderRadius: '14px',
+                padding: '14px 20px',
+                fontSize: '14px',
+                fontWeight: '500',
+                boxShadow: '0 10px 40px rgba(0,0,0,0.25)',
+              },
+              success: {
+                iconTheme: { primary: '#4ade80', secondary: '#1e293b' },
+              },
+              error: {
+                iconTheme: { primary: '#f87171', secondary: '#1e293b' },
+              },
+            }}
+          />
+          <Header />
+          <main className="flex-grow">
+            {children}
+          </main>
+          <Footer />
+        </AuthProvider>
+      </body>
+    </html>
+  );
+}
