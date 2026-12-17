@@ -103,10 +103,10 @@ export default function ContactPage() {
                 Email & Phone
               </h3>
               <p className="text-gray-600 mb-2">
-                <span className="font-semibold">Email:</span> info@vietnamcredit.com.vn
+                <span className="font-semibold">Email:</span> vncredit@info.com
               </p>
               <p className="text-gray-600">
-                <span className="font-semibold">Phone:</span> +84 (24) 6262 0333
+                <span className="font-semibold">Phone:</span> 12345678
               </p>
             </div>
           </div>

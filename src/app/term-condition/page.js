@@ -48,7 +48,7 @@ const TermsPage = () => {
           </p>
 
           <div className="mt-12 pt-8 border-t border-gray-100 text-center">
-            <p className="text-gray-500">For more information, please contact our legal department at <a href="mailto:legal@vietnamcredit.com.vn" className="text-brand-blue underline">legal@vietnamcredit.com.vn</a></p>
+            <p className="text-gray-500">For more information, please contact our legal department at <a href="mailto:vncredit@info.com" className="text-brand-blue underline">vncredit@info.com</a></p>
           </div>
         </div>
       </div>

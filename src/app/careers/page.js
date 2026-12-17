@@ -63,7 +63,7 @@ const CareersPage = () => {
 
           <div className="p-12 text-center bg-brand-blue/5">
             <h3 className="text-xl font-bold text-gray-900 mb-2">Don't see a perfect match?</h3>
-            <p className="text-gray-600 mb-6">Send us your CV anyway at <a href="mailto:hr@vietnamcredit.com.vn" className="text-brand-blue font-medium underline">hr@vietnamcredit.com.vn</a></p>
+            <p className="text-gray-600 mb-6">Send us your CV anyway at <a href="mailto:vncredit@info.com" className="text-brand-blue font-medium underline">hr@vietnamcredit.com.vn</a></p>
           </div>
         </div>
       </div>

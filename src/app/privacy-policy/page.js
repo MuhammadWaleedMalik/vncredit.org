@@ -51,7 +51,7 @@ const PrivacyPage = () => {
           </p>
 
           <div className="mt-12 pt-8 border-t border-gray-100 text-center text-gray-500">
-            <p>If you have any questions regarding this privacy policy, you may contact us at <a href="mailto:privacy@vietnamcredit.com.vn" className="text-brand-blue underline">privacy@vietnamcredit.com.vn</a></p>
+            <p>If you have any questions regarding this privacy policy, you may contact us at <a href="mailto:vncredit@info.com" className="text-brand-blue underline">vncredit@info.com</a></p>
           </div>
         </div>
       </div>

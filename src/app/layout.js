@@ -16,7 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "VNCredit - Trustworthy Insights",
+  icons: {"icon":"/vncredit.ico"},
+
+  title: "vncredit",
   description: "Vietnam's leading credit reporting and business information provider.",
 };
 
