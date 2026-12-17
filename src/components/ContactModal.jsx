@@ -39,7 +39,7 @@ const ContactModal = ({ isOpen, onClose }) => {
               type="email" 
               required
               className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-blue/20 focus:border-brand-blue outline-none transition-all"
-              placeholder="example@email.com"
+              placeholder="contact@vncredit.invalid"
             />
           </div>
 
