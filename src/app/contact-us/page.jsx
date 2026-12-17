@@ -103,7 +103,7 @@ export default function ContactUs() {
                 Email & Phone
               </h3>
               <p className="text-gray-600 mb-2">
-                <span className="font-semibold">Email:</span> vncredit@info.com
+                <span className="font-semibold">Email:</span> contact@vncredit.invalid
               </p>
               <p className="text-gray-600">
                 <span className="font-semibold">Phone:</span> 12345678
