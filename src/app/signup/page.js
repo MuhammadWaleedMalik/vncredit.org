@@ -124,7 +124,7 @@ const SignupPage = () => {
               <label className="text-sm font-bold text-gray-700 ml-1">Email Address <span className="text-red-500">*</span></label>
               <div className="relative">
                 <FiMail className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 w-4 h-4" />
-                <input type="email" name="email" value={formData.email} onChange={handleChange} className={inputClass} placeholder="email@company.com" required />
+                <input type="email" name="email" value={formData.email} onChange={handleChange} className={inputClass} placeholder="Email address" required />
               </div>
             </div>
 
